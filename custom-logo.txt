@@ -1,0 +1,7 @@
+To set your own custom logo copy your lgo image file to img folder.
+Next run change_logo.py script with "python3 change_logo.py" command.
+Select your logo. It will be automatically resized and saved in src/logo.h.
+For your logo to display you also need to set SHOW_LOGO to true in config.h file.
+
+[of course recompile and upload code to mcu after doing that]
+[change_logo.py script supports png, jpg and jpeg files]

@@ -29,6 +29,9 @@ const int selectedNozzle = 1;
 int percent = 35;
 int PrevPercent = 34;
 
+int heaters;
+
+int p[24];
 
 void drawTemperatureCard(
   const char* name,
@@ -140,7 +143,7 @@ void setPos(int n, int p[24]) {
   }
 }
 
-int p[24];
+
 void drawDashboard(int heaters) {
   int w = 100;
   int h = 60;
@@ -270,7 +273,6 @@ void clear() {
 }
 
 
-int heaters;
 
 void setup() {
   pinMode(BACKLIT_PIN, OUTPUT);
